@@ -3,6 +3,8 @@ package com.jikkosoft.twosum;
 import java.util.HashMap;
 import java.util.Map;
 
+import static java.lang.System.*;
+
 public class TwoSum {
     /**
      * Devuelve solo los índices de dos números que suman target.
@@ -19,6 +21,9 @@ public class TwoSum {
             }
             // Guardamos el actual para futuras iteraciones
             seen.put(nums[i], i);
+            out.println("Mapa actual: " + seen.toString());
+            out.println("----------------------------------");
+
         }
         return null;
     }
