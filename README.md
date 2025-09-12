@@ -40,7 +40,7 @@ int target = 9;
 **Entrada:**
 ```java
 int[] listNumbers = {1, 2, 3, 7, 8};
-int target = 10;
+int target = 11;
 ```
 **Salida:**
 ```
